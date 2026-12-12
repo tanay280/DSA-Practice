@@ -49,6 +49,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/tanay280/DSA-Practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/tanay280/DSA-Practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/tanay280/DSA-Practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/tanay280/DSA-Practice/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Two Pointers
 |  |
 | ------- |
@@ -60,6 +61,7 @@
 | [0088-merge-sorted-array](https://github.com/tanay280/DSA-Practice/tree/master/0088-merge-sorted-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/tanay280/DSA-Practice/tree/master/0922-sort-array-by-parity-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/tanay280/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/tanay280/DSA-Practice/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Sorting
 |  |
 | ------- |
@@ -76,6 +78,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/tanay280/DSA-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/tanay280/DSA-Practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/tanay280/DSA-Practice/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/tanay280/DSA-Practice/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Quicksort
 |  |
 | ------- |
@@ -147,6 +150,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/tanay280/DSA-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/tanay280/DSA-Practice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/tanay280/DSA-Practice/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [4014-minimum-total-price-after-applying-discounts](https://github.com/tanay280/DSA-Practice/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Bracket Sequences
 |  |
 | ------- |
