@@ -96,6 +96,7 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/tanay280/DSA-Practice/tree/master/0007-reverse-integer) |
+| [0013-roman-to-integer](https://github.com/tanay280/DSA-Practice/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/tanay280/DSA-Practice/tree/master/0029-divide-two-integers) |
 | [0066-plus-one](https://github.com/tanay280/DSA-Practice/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/tanay280/DSA-Practice/tree/master/0070-climbing-stairs) |
@@ -137,6 +138,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/tanay280/DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/tanay280/DSA-Practice/tree/master/0006-zigzag-conversion) |
 | [0010-regular-expression-matching](https://github.com/tanay280/DSA-Practice/tree/master/0010-regular-expression-matching) |
+| [0013-roman-to-integer](https://github.com/tanay280/DSA-Practice/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/tanay280/DSA-Practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0516-longest-palindromic-subsequence](https://github.com/tanay280/DSA-Practice/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/tanay280/DSA-Practice/tree/master/0583-delete-operation-for-two-strings) |
@@ -210,6 +212,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/tanay280/DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/tanay280/DSA-Practice/tree/master/0013-roman-to-integer) |
 | [0268-missing-number](https://github.com/tanay280/DSA-Practice/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/tanay280/DSA-Practice/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/tanay280/DSA-Practice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
