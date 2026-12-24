@@ -39,6 +39,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/tanay280/DSA-Practice/tree/master/0643-maximum-average-subarray-i) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/tanay280/DSA-Practice/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/tanay280/DSA-Practice/tree/master/0746-min-cost-climbing-stairs) |
+| [0896-monotonic-array](https://github.com/tanay280/DSA-Practice/tree/master/0896-monotonic-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/tanay280/DSA-Practice/tree/master/0922-sort-array-by-parity-ii) |
 | [0931-minimum-falling-path-sum](https://github.com/tanay280/DSA-Practice/tree/master/0931-minimum-falling-path-sum) |
 | [1049-last-stone-weight-ii](https://github.com/tanay280/DSA-Practice/tree/master/1049-last-stone-weight-ii) |
