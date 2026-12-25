@@ -66,6 +66,7 @@
 | [0042-trapping-rain-water](https://github.com/tanay280/DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/tanay280/DSA-Practice/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/tanay280/DSA-Practice/tree/master/0088-merge-sorted-array) |
+| [0392-is-subsequence](https://github.com/tanay280/DSA-Practice/tree/master/0392-is-subsequence) |
 | [0922-sort-array-by-parity-ii](https://github.com/tanay280/DSA-Practice/tree/master/0922-sort-array-by-parity-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/tanay280/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/tanay280/DSA-Practice/tree/master/4014-minimum-total-price-after-applying-discounts) |
@@ -144,6 +145,7 @@
 | [0010-regular-expression-matching](https://github.com/tanay280/DSA-Practice/tree/master/0010-regular-expression-matching) |
 | [0013-roman-to-integer](https://github.com/tanay280/DSA-Practice/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/tanay280/DSA-Practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0392-is-subsequence](https://github.com/tanay280/DSA-Practice/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/tanay280/DSA-Practice/tree/master/0412-fizz-buzz) |
 | [0516-longest-palindromic-subsequence](https://github.com/tanay280/DSA-Practice/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/tanay280/DSA-Practice/tree/master/0583-delete-operation-for-two-strings) |
@@ -197,6 +199,7 @@
 | [0174-dungeon-game](https://github.com/tanay280/DSA-Practice/tree/master/0174-dungeon-game) |
 | [0198-house-robber](https://github.com/tanay280/DSA-Practice/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/tanay280/DSA-Practice/tree/master/0300-longest-increasing-subsequence) |
+| [0392-is-subsequence](https://github.com/tanay280/DSA-Practice/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/tanay280/DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/tanay280/DSA-Practice/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/tanay280/DSA-Practice/tree/master/0516-longest-palindromic-subsequence) |
