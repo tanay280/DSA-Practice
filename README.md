@@ -119,6 +119,7 @@
 | [2965-find-missing-and-repeated-values](https://github.com/tanay280/DSA-Practice/tree/master/2965-find-missing-and-repeated-values) |
 | [3360-stone-removal-game](https://github.com/tanay280/DSA-Practice/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/tanay280/DSA-Practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/tanay280/DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
@@ -157,6 +158,7 @@
 | [1143-longest-common-subsequence](https://github.com/tanay280/DSA-Practice/tree/master/1143-longest-common-subsequence) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/tanay280/DSA-Practice/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2418-sort-the-people](https://github.com/tanay280/DSA-Practice/tree/master/2418-sort-the-people) |
+| [3894-traffic-signal-color](https://github.com/tanay280/DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -259,6 +261,7 @@
 | [0412-fizz-buzz](https://github.com/tanay280/DSA-Practice/tree/master/0412-fizz-buzz) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/tanay280/DSA-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3360-stone-removal-game](https://github.com/tanay280/DSA-Practice/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/tanay280/DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
