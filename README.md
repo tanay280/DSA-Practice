@@ -54,6 +54,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/tanay280/DSA-Practice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/tanay280/DSA-Practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/tanay280/DSA-Practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/tanay280/DSA-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/tanay280/DSA-Practice/tree/master/4014-minimum-total-price-after-applying-discounts) |
 ## Two Pointers
 |  |
@@ -267,6 +268,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/tanay280/DSA-Practice/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/tanay280/DSA-Practice/tree/master/1732-find-the-highest-altitude) |
 | [2574-left-and-right-sum-differences](https://github.com/tanay280/DSA-Practice/tree/master/2574-left-and-right-sum-differences) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/tanay280/DSA-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Divide and Conquer
 |  |
 | ------- |
